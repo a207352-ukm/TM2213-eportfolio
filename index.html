@@ -1,6 +1,56 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ReUse | Mobile Programming e-Portfolio</title><link rel="stylesheet" href="style.css"></head><body>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ReUse | Mobile Programming e-Portfolio</title><link rel="stylesheet" href="style.css">
+<style>
+.video-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #101810;
+  margin-top: 18px;
+}
+.video-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.video-embed-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: 18px;
+  border-radius: 10px;
+  background: #172c22;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+.video-embed-placeholder .play-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff;
+  color: #176b4e;
+}
+.video-embed-placeholder small {
+  color: #cedbd0;
+  font-size: 11px;
+}
+</style>
+
+</head><body>
 <header><a class="logo" href="#home">♻ REUSE <small>· E-PORTFOLIO</small></a><button id="menu">☰</button>
 <nav id="nav"><a href="#profile">SDG 12</a><a href="#labs">Labs</a><a href="#projects">Projects</a><a href="#reflection">Reflection</a><a href="#skills">Skills</a><a href="#resources">Resources</a></nav></header>
 <main>
@@ -51,35 +101,45 @@
   <h3>Basic Layout with Jetpack Compose</h3>
   <p>Built the initial ReUse home-screen interface using Jetpack Compose layout components such as Row, Column, Box, Image and Text. The layout established the visual structure and branding of the second-hand marketplace.</p>
   <p class="learn"><b>What I learned:</b> How to arrange UI elements, manage alignment and spacing, and structure a screen with Composable functions.</p>
-  <a class="video-placeholder single-video" href="https://youtu.be/uwavvV8IB5c" target="_blank" rel="noreferrer" aria-label="LAB 1 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 1 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+  <div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/uwavvV8IB5c" title="LAB 1 · YOUTUBE VIDEO" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+</div>
 </article>
 <article class="work-card">
   <div class="work-top"><small>LAB 02</small><span>REUSE APP</span></div>
   <h3>Interaction and State with Jetpack Compose</h3>
   <p>Extended the ReUse interface with user interaction, including text input and button actions. The UI responds to user input rather than displaying static content only.</p>
   <p class="learn"><b>What I learned:</b> How remember and mutableStateOf hold UI state and trigger recomposition when the state changes.</p>
-  <a class="video-placeholder single-video" href="https://youtu.be/uIy9r3-pJsc" target="_blank" rel="noreferrer" aria-label="LAB 2 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 2 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+  <div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/uIy9r3-pJsc" title="LAB 2 · YOUTUBE VIDEO" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+</div>
 </article>
 <article class="work-card">
   <div class="work-top"><small>LAB 03</small><span>REUSE APP</span></div>
   <h3>Material Design</h3>
   <p>Improved the ReUse interface with a customised Material theme, a consistent colour scheme, typography and Card components. Added a simple expandable-card interaction to improve the user experience.</p>
   <p class="learn"><b>What I learned:</b> How Material Design creates a consistent interface and how animateContentSize() can animate changes in card size.</p>
-  <a class="video-placeholder single-video" href="https://youtu.be/DNXYQRDqMC0" target="_blank" rel="noreferrer" aria-label="LAB 3 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 3 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+  <div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/DNXYQRDqMC0" title="LAB 3 · YOUTUBE VIDEO" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+</div>
 </article>
 <article class="work-card">
   <div class="work-top"><small>LAB 04</small><span>REUSE APP</span></div>
   <h3>Navigation and ViewModel</h3>
   <p>Extended ReUse into a multi-screen application. Navigation routes connect the screens, while a shared ViewModel manages app data that is needed by different screens.</p>
   <p class="learn"><b>What I learned:</b> How NavController handles screen transitions and how a ViewModel shares UI state across screens.</p>
-  <a class="video-placeholder single-video" href="https://youtu.be/LcHAyrVmLmI" target="_blank" rel="noreferrer" aria-label="LAB 4 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 4 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+  <div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/LcHAyrVmLmI" title="LAB 4 · YOUTUBE VIDEO" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+</div>
 </article>
 <article class="work-card">
   <div class="work-top"><small>LAB 05</small><span>REUSE APP</span></div>
   <h3>Room Database Integration</h3>
   <p>Added local persistent storage to ReUse using Room. The database structure includes an Entity, DAO and Room Database, connected to the app through a Repository and ViewModel.</p>
   <p class="learn"><b>What I learned:</b> How to insert, read and manage local data with Flow so saved information remains available after the app is restarted.</p>
-  <a class="video-placeholder single-video" href="https://youtu.be/fZD6wDgqyYM" target="_blank" rel="noreferrer" aria-label="LAB 5 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 5 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+  <div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/fZD6wDgqyYM" title="LAB 5 · YOUTUBE VIDEO" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+</div>
 </article>
 </div>
 </section>
@@ -103,7 +163,9 @@
     <li>UI state is managed with mutableStateOf() or StateFlow.</li>
   </ul>
   <p class="learn"><b>What I learned:</b> How to connect an SDG problem to an app solution, build a multi-screen workflow and share data across screens using a ViewModel.</p>
-  <a class="video-placeholder single-video" href="https://youtu.be/O4zp7hJJW9Y" target="_blank" rel="noreferrer" aria-label="PROJECT 1 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>PROJECT 1 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+  <div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/O4zp7hJJW9Y" title="PROJECT 1 · YOUTUBE VIDEO" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+</div>
 </article>
 <article class="project-work featured">
   <div class="work-top"><small>PROJECT 02</small><span>SAME APP · REUSE</span></div>
@@ -120,7 +182,11 @@
     <li>Multiple screens for Home, Search, Sell, Product Details, Profile, Favourites, Recently Viewed, Categories and Community.</li>
   </ul>
   <p class="learn"><b>What I learned:</b> How to integrate camera input, REST API data, local persistence and cloud data in the same Android application.</p>
-  <a class="video-placeholder single-video" href="PASTE_PROJECT_2_YOUTUBE_URL_HERE" target="_blank" rel="noreferrer" aria-label="PROJECT 2 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>PROJECT 2 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+  <div class="video-embed-placeholder">
+  <span class="play-icon">▶</span>
+  <b>PROJECT 2 · YOUTUBE VIDEO</b>
+  <small>Project 2 video link has not been added yet.</small>
+</div>
 </article>
 </div>
 </section>
