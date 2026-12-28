@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReUse | Mobile Programming e-Portfolio</title><link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="#home">♻ REUSE <small>· E-PORTFOLIO</small></a><button id="menu">☰</button>
+<nav id="nav"><a href="#profile">SDG 12</a><a href="#labs">Labs</a><a href="#projects">Projects</a><a href="#reflection">Reflection</a><a href="#skills">Skills</a><a href="#resources">Resources</a></nav></header>
+<main>
+<section class="hero" id="home">
+<div class="identity">
+<p class="eyebrow">STUDENT E-PORTFOLIO · TM2213</p>
+<h1 class="student-name">YANG SIHANG</h1>
+<p class="student-matric">A207352</p>
+<div class="hero-divider"></div>
+<p class="eyebrow sdg-eyebrow">SDG 12 · RESPONSIBLE CONSUMPTION AND PRODUCTION</p>
+<h2 class="hero-sdg-title">Give Products<br><em>a Second Life.</em></h2>
+<p class="identity-sub">ReUse is a second-hand marketplace that helps people sell, discover and reuse pre-owned products to reduce unnecessary waste.</p>
+<a class="button" href="https://github.com/a207352-ukm/TM2213" target="_blank" rel="noreferrer">View My GitHub ↗</a>
+</div>
+<div class="hero-media">
+<div class="phone-shot-frame">
+<img id="reuseScreenshot" src="reuse-home.png" alt="ReUse app screenshot">
+<div class="screenshot-placeholder" id="screenshotPlaceholder">
+<span class="plus">＋</span>
+<strong>REUSE APP SCREENSHOT</strong>
+<small>Add your vertical screenshot as <b>reuse-home.png</b> in this folder.</small>
+</div>
+</div>
+</div>
+</section>
+<section id="profile">
+<p class="eyebrow">01 · SUSTAINABLE DEVELOPMENT GOAL</p>
+<h2>SDG 12 — Responsible Consumption and Production</h2>
+<p class="section-intro">SDG 12 promotes sustainable consumption and production patterns. It encourages people to reduce waste, use resources responsibly and extend the useful life of products.</p>
+<div class="cols sdg-content">
+<article>
+<h3>The Problem</h3>
+<p>Many products that are still usable are discarded when their owners no longer need them. At the same time, other people may be looking for affordable products. This creates avoidable waste and shortens product lifecycles.</p>
+</article>
+<article>
+<h3>How ReUse Helps</h3>
+<p>ReUse provides a second-hand marketplace where users can list items for sale, browse available products, save favourites and share listings with the community. By connecting people who have items with people who can reuse them, the app encourages product reuse and helps reduce unnecessary disposal.</p>
+</article>
+</div>
+</section>
+<section class="shade" id="labs">
+<p class="eyebrow">02 · LAB DEVELOPMENT</p>
+<h2>ReUse — Laboratory Progress</h2>
+<p class="section-intro">All five labs develop the same ReUse application step by step. Each lab adds a new concept or capability to the app.</p>
+<div class="cards">
+<article class="work-card">
+  <div class="work-top"><small>LAB 01</small><span>REUSE APP</span></div>
+  <h3>Basic Layout with Jetpack Compose</h3>
+  <p>Built the initial ReUse home-screen interface using Jetpack Compose layout components such as Row, Column, Box, Image and Text. The layout established the visual structure and branding of the second-hand marketplace.</p>
+  <p class="learn"><b>What I learned:</b> How to arrange UI elements, manage alignment and spacing, and structure a screen with Composable functions.</p>
+  <a class="video-placeholder single-video" href="PASTE_LAB_1_YOUTUBE_URL_HERE" target="_blank" rel="noreferrer" aria-label="LAB 1 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 1 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+</article>
+<article class="work-card">
+  <div class="work-top"><small>LAB 02</small><span>REUSE APP</span></div>
+  <h3>Interaction and State with Jetpack Compose</h3>
+  <p>Extended the ReUse interface with user interaction, including text input and button actions. The UI responds to user input rather than displaying static content only.</p>
+  <p class="learn"><b>What I learned:</b> How remember and mutableStateOf hold UI state and trigger recomposition when the state changes.</p>
+  <a class="video-placeholder single-video" href="PASTE_LAB_2_YOUTUBE_URL_HERE" target="_blank" rel="noreferrer" aria-label="LAB 2 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 2 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+</article>
+<article class="work-card">
+  <div class="work-top"><small>LAB 03</small><span>REUSE APP</span></div>
+  <h3>Material Design</h3>
+  <p>Improved the ReUse interface with a customised Material theme, a consistent colour scheme, typography and Card components. Added a simple expandable-card interaction to improve the user experience.</p>
+  <p class="learn"><b>What I learned:</b> How Material Design creates a consistent interface and how animateContentSize() can animate changes in card size.</p>
+  <a class="video-placeholder single-video" href="PASTE_LAB_3_YOUTUBE_URL_HERE" target="_blank" rel="noreferrer" aria-label="LAB 3 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 3 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+</article>
+<article class="work-card">
+  <div class="work-top"><small>LAB 04</small><span>REUSE APP</span></div>
+  <h3>Navigation and ViewModel</h3>
+  <p>Extended ReUse into a multi-screen application. Navigation routes connect the screens, while a shared ViewModel manages app data that is needed by different screens.</p>
+  <p class="learn"><b>What I learned:</b> How NavController handles screen transitions and how a ViewModel shares UI state across screens.</p>
+  <a class="video-placeholder single-video" href="PASTE_LAB_4_YOUTUBE_URL_HERE" target="_blank" rel="noreferrer" aria-label="LAB 4 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 4 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+</article>
+<article class="work-card">
+  <div class="work-top"><small>LAB 05</small><span>REUSE APP</span></div>
+  <h3>Room Database Integration</h3>
+  <p>Added local persistent storage to ReUse using Room. The database structure includes an Entity, DAO and Room Database, connected to the app through a Repository and ViewModel.</p>
+  <p class="learn"><b>What I learned:</b> How to insert, read and manage local data with Flow so saved information remains available after the app is restarted.</p>
+  <a class="video-placeholder single-video" href="PASTE_LAB_5_YOUTUBE_URL_HERE" target="_blank" rel="noreferrer" aria-label="LAB 5 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>LAB 5 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+</article>
+</div>
+</section>
+<section id="projects">
+<p class="eyebrow">03 · PROJECT DEVELOPMENT</p>
+<h2>ReUse — Project Work</h2>
+<p class="section-intro">Project 1 and Project 2 continue the development of the same ReUse application. Project 1 establishes the SDG-based multi-screen app; Project 2 extends the app with additional integrations.</p>
+<div class="cols">
+<article class="project-work">
+  <div class="work-top"><small>PROJECT 01</small><span>SAME APP · REUSE</span></div>
+  <h3>ReUse — Complete SDG Mobile Application</h3>
+  <b>SDG 12 · Responsible Consumption and Production</b>
+  <h4>Problem Statement</h4>
+  <p>Usable products are often thrown away, creating unnecessary waste even though other people may still need them. ReUse addresses this problem by providing a mobile marketplace where users can list products and browse items for reuse.</p>
+  <h4>Implementation</h4>
+  <ul>
+    <li>At least five screens built with Jetpack Compose and Material Design.</li>
+    <li>Navigation Compose routes connect the different screens.</li>
+    <li>A shared ViewModel manages app data across screens.</li>
+    <li>Users can add an item and view it on another screen.</li>
+    <li>UI state is managed with mutableStateOf() or StateFlow.</li>
+  </ul>
+  <p class="learn"><b>What I learned:</b> How to connect an SDG problem to an app solution, build a multi-screen workflow and share data across screens using a ViewModel.</p>
+  <a class="video-placeholder single-video" href="PASTE_PROJECT_1_YOUTUBE_URL_HERE" target="_blank" rel="noreferrer" aria-label="PROJECT 1 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>PROJECT 1 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+</article>
+<article class="project-work featured">
+  <div class="work-top"><small>PROJECT 02</small><span>SAME APP · REUSE</span></div>
+  <h3>ReUse — Enhanced Mobile Application</h3>
+  <b>SDG 12 · Responsible Consumption and Production</b>
+  <h4>Problem Statement</h4>
+  <p>ReUse continues to address unnecessary product waste by making it easier for users to sell, browse, save and share second-hand items. The enhanced version adds data services and device features to support a more complete marketplace experience.</p>
+  <h4>Implementation</h4>
+  <ul>
+    <li>Camera integration to capture product photos.</li>
+    <li>Retrofit HTTP GET requests to retrieve live product data from DummyJSON.</li>
+    <li>Room database to store local products, favourites and recently viewed items.</li>
+    <li>Firebase Cloud Firestore to publish and retrieve Community listings.</li>
+    <li>Multiple screens for Home, Search, Sell, Product Details, Profile, Favourites, Recently Viewed, Categories and Community.</li>
+  </ul>
+  <p class="learn"><b>What I learned:</b> How to integrate camera input, REST API data, local persistence and cloud data in the same Android application.</p>
+  <a class="video-placeholder single-video" href="PASTE_PROJECT_2_YOUTUBE_URL_HERE" target="_blank" rel="noreferrer" aria-label="PROJECT 2 · YOUTUBE VIDEO"><span class="play-icon">▶</span><b>PROJECT 2 · YOUTUBE VIDEO</b><small>Click here to add / open your YouTube video</small></a>
+</article>
+</div>
+</section>
+<section class="shade" id="reflection"><p class="eyebrow">04 · REFLECTION</p><h2>My Learning Journey</h2><article><h3>From individual concepts to an integrated Android application.</h3><p>Throughout this course, I developed my Android programming skills through practical exercises and project work. I learned to build interfaces, handle user interactions, organise screens and store information locally. In ReUse, I extended these skills by connecting an external REST API, capturing product photos with the camera and sharing community listings through Firebase Firestore.</p><p>One important challenge was making different components work together reliably. Debugging configuration issues and testing each feature helped me understand the application development process.</p></article></section>
+<section id="skills"><p class="eyebrow">05 · SKILLS & TECH STACK</p><h2>Technologies I Used</h2><div class="skills"><span>Kotlin</span><span>Android Studio</span><span>Jetpack Compose</span><span>Navigation</span><span>ViewModel</span><span>Room Database</span><span>Retrofit</span><span>REST API</span><span>Camera</span><span>Firebase Firestore</span><span>GitHub</span></div></section>
+<section class="shade" id="resources"><p class="eyebrow">06 · RESOURCES & REFERENCES</p><h2>Resources I Used</h2><div class="resources">
+<a href="https://developer.android.com/develop/ui/compose" target="_blank">Jetpack Compose documentation ↗</a><a href="https://developer.android.com/training/data-storage/room" target="_blank">Room documentation ↗</a><a href="https://square.github.io/retrofit/" target="_blank">Retrofit documentation ↗</a><a href="https://dummyjson.com/docs/products" target="_blank">DummyJSON Products API ↗</a><a href="https://firebase.google.com/docs/firestore" target="_blank">Cloud Firestore documentation ↗</a><a href="https://docs.github.com/en/pages" target="_blank">GitHub Pages documentation ↗</a></div>
+<article><b>AI Assistance Acknowledgement</b><p>AI tools were used to support brainstorming, explanations, troubleshooting and improvement of written content. The student is responsible for reviewing the content, implementation, testing and final submission.</p></article></section>
+</main><footer>YANG SIHANG · A207352 · TM2213 · MOBILE PROGRAMMING · 2026</footer><script src="script.js"></script></body></html>
