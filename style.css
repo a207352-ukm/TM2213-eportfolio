@@ -82,3 +82,47 @@ a.video-placeholder.single-video small{font-size:10px;color:#cedbd0;letter-spaci
   .hero-media{min-height:0;padding:10px 0 20px}
   .phone-shot-frame{width:min(72vw,270px);max-height:none}
 }
+
+/* Video embed and labelled screenshots */
+.video-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #101810;
+  margin-top: 18px;
+}
+.video-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.work-shot {
+  margin-top: 14px;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent;
+}
+.work-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #e1e8df;
+}
+.shot-label {
+  margin: 14px 0 0;
+  padding: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: #176b4e;
+  background: transparent;
+  border: 0;
+  text-align: center;
+}
